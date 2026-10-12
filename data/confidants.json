@@ -74,7 +74,7 @@
       "max_rank": 10,
       "romanceable": false,
       "unlock": {
-        "date": null,
+        "date": "2016-04-12",
         "condition": "Story event during the second visit to Kamoshida's castle."
       },
       "availability": [
@@ -122,7 +122,6 @@
       "modifiers": [],
       "sources": [],
       "todo": [
-        "Exact unlock date",
         "Which days of the week and which time (day/night) he is available",
         "Confirm there is no deadline",
         "Any social stat requirements?",
